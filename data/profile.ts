@@ -142,7 +142,7 @@ export const projects: Project[] = [
     context: 'SleekTeq Solutions · Mobile health app',
     category: 'Mobile',
     summary:
-      'A mobile app that helps individuals and families track blood pressure, blood glucose, SpO2, temperature and BMI, with trend charts, plain-language health insights, reminders and premium subscriptions.',
+      'A mobile app that helps individuals and families track blood pressure, blood glucose, SpO2, temperature and BMI, with trend charts, plain-language health insights, reminders and paid subscriptions.',
     highlights: [
       'Lead backend developer: built the Express + TypeScript REST API on MySQL',
       'JWT auth with refresh-token rotation, Google sign-in and email OTP verification',

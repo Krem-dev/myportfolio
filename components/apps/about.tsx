@@ -198,13 +198,13 @@ export default function About() {
           <SettingCard
             icon={<RibbonColor fontSize={24} />}
             title="Certifications"
-            description={certifications.map((c) => c.name.replace(/ \(.+\)$/, '')).slice(0, 3).join(' · ') + ` and ${certifications.length - 3} more`}
+            description={`${certifications.length} certifications including ${certifications[0].name.replace(/ \(.+\)$/, '')}`}
             action={<ChevronRightRegular />}
             onClick={() => openApp('skills')}
           />
           <SettingCard icon={<LocationRippleColor fontSize={24} />} title="Based in" description={profile.location} />
-          <SettingCard icon={<GlobeColor fontSize={24} />} title="Languages" description={profile.languages.join(' · ')} />
-          <SettingCard icon={<LightbulbColor fontSize={24} />} title="Interests" description={profile.interests.join(' · ')} />
+          <SettingCard icon={<GlobeColor fontSize={24} />} title="Languages" description={profile.languages.join(', ')} />
+          <SettingCard icon={<LightbulbColor fontSize={24} />} title="Interests" description={profile.interests.join(', ')} />
         </CardGroup>
       </Section>
 

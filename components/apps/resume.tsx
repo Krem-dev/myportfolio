@@ -55,12 +55,9 @@ const useStyles = makeStyles({
   heading: {
     margin: '26px 0 10px',
     paddingBottom: '4px',
-    borderBottom: '1px solid #d4d4d4',
-    fontSize: '11px',
+    fontSize: '13px',
     fontWeight: tokens.fontWeightSemibold,
-    letterSpacing: '0.12em',
-    textTransform: 'uppercase',
-    color: '#777777',
+    color: '#444444',
   },
   entry: { display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', columnGap: '16px' },
   entryTitle: { fontWeight: tokens.fontWeightSemibold, color: '#111111' },
@@ -207,7 +204,7 @@ export default function Resume() {
           {skills.map((g) => (
             <div key={g.group} className={s.skillRow}>
               <div className={s.skillLabel}>{g.group}</div>
-              <div>{g.items.join(' · ')}</div>
+              <div>{g.items.join(', ')}</div>
             </div>
           ))}
 
