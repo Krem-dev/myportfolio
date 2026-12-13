@@ -15,7 +15,7 @@ export function readInitialTheme(): ThemeMode {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved === 'light' || saved === 'dark') return saved;
   } catch {}
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return 'light';
 }
 
 export const useThemeStore = create<ThemeStore>((set, get) => ({
